@@ -73,21 +73,22 @@ En cas de problème avec les données de CO₂ ou d’échange, nous nous recent
 - Codage pair à pair sur les modules JS et intégration finale prévue pendant les vacances NOEL.
 
 ### Répartition des rôles (flexibles pour l'instant)
-- **Runnian Lu (Data & Frontend journalier/mois)**  
+- **Runnian Lu (Data & Frontend journalier/mois)** 
+  - Lancement du projet
   - Traitement Python des données, génération JSON.  
   - Visualisation principale : courbe interactive de production/consommation (D3.js).  
   - Structure HTML + CSS modulaire.
 
-- **Hugo ... (Analyse des profils saisonniers et jours ouvrés/week-end)**  
+- **... (Analyse des profils saisonniers et jours ouvrés/week-end)**  
   - Calculs des profils moyens, écart type et analyses dynamiques.  
   - Visualisation comparative + texte d’interprétation automatique.
 
-- **Yifan Xiang (Carte des flux transfrontaliers + CO₂)**  
+- **... (Carte des flux transfrontaliers + CO₂)**  
   - Ajout des colonnes nécessaires dans le traitement.  
   - Carte D3.geo avec flèches dynamiques et couplage slider.  
   - Refactoring JavaScript (modularisation, compatibilité).
 
-- **MZ... (Évaluation quotidienne par filière)**  
+- **... (Évaluation quotidienne par filière)**  
   - Analyse quantitative de la production par type (nucléaire, solaire, etc.)  
   - Préparation d’une visualisation secondaire + synthèse graphique en panneau latéral.  
 
