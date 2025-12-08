@@ -77,7 +77,7 @@ En cas de problème avec les données de CO₂ ou d’échange, nous nous recent
   - Lancement du projet
   - Traitement Python des données, génération JSON.  
   - Visualisation principale : courbe interactive de production/consommation (D3.js).  
-  - Structure HTML + CSS modulaire.
+  - Structure HTML + CSS modulaire basique.
 
 - **... (Analyse des profils saisonniers et jours ouvrés/week-end)**  
   - Calculs des profils moyens, écart type et analyses dynamiques.  
