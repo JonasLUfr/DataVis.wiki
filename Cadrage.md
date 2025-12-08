@@ -79,9 +79,14 @@ En cas de problème avec les données de CO₂ ou d’échange, nous nous recent
   - Visualisation principale : courbe interactive de production/consommation (D3.js).  
   - Structure HTML + CSS modulaire basique.
 
-- **... (Analyse des profils saisonniers et jours ouvrés/week-end)**  
-  - Calculs des profils moyens, écart type et analyses dynamiques.  
-  - Visualisation comparative + texte d’interprétation automatique.
+- **Xiang Yifan (Analyse profils saisonniers & Jour ouvré vs Week-end)**  
+  - Construction des profils moyens par saison (hiver, printemps, été, automne).  
+  - Calcul et visualisation de l’écart hiver–été et de l’écart global entre saisons.  
+  - Mise en place de l’analyse dynamique liée à l’heure sélectionnée.  
+  - Développement de la comparaison Jour ouvré vs Week-end (D3.js).  
+  - Génération des profils horaires moyens à partir des fichiers JSON.  
+  - Interpretation des pics de consommation (heures de pointe, usages domestiques et professionnels).  
+  - Intégration et mise en forme dans les pages HTML dédiées.
 
 - **... (Carte des flux transfrontaliers + CO₂)**  
   - Ajout des colonnes nécessaires dans le traitement.  
