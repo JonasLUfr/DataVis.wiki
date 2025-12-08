@@ -1,0 +1,116 @@
+# Document de cadrage – Projet de visualisation : Mix électrique français 🇫🇷
+
+## Quel est le problème abordé ? À quel besoin répondez-vous ?
+
+La consommation et la production d'électricité en France sont des phénomènes complexes, influencés par des facteurs saisonniers, économiques et environnementaux. Pourtant, les données de RTE (éco2mix) restent souvent peu accessibles au grand public, malgré leur richesse.
+
+Notre projet vise à **rendre lisibles, interactives et pédagogiques ces données énergétiques** en proposant une plateforme de visualisation intuitive, permettant d’explorer les dynamiques journalières, mensuelles, saisonnières et transfrontalières. L’objectif est d’**aider à mieux comprendre le mix énergétique français** et ses évolutions quotidiennes.
+
+---
+
+## Public visé & tâches clés
+
+Ce projet s’adresse principalement à un **public curieux, citoyen, étudiant ou enseignant**, ainsi qu’à toute personne souhaitant mieux comprendre les enjeux de production et de consommation électriques en France.
+
+### Les tâches que notre projet permettra d’accomplir :
+1. **Observer les variations quotidiennes et mensuelles de l’offre et de la consommation d’électricité en France.**, afin de comprendre la situation initiale de l’approvisionnement et de l’utilisation de l’électricité, et de fournir ainsi une base pour les analyses ultérieures des importations et des exportations.  
+2. **Comparer la consommation électrique entre un jour ouvré et un week-end**, et identifier les pics de demande liés à l’activité économique.  
+3. **Observer la variation saisonnière des profils de consommation**, et comprendre l’impact du chauffage ou de la météo sur le réseau.  
+4. **Analyser les flux d’import/export d’électricité aux frontières** et **leur impact carbone** en temps réel.
+
+Ces tâches sont cruciales pour décrypter le fonctionnement réel du réseau électrique, au-delà des moyennes annuelles, et mieux percevoir les interactions entre usages, météo et politique énergétique.
+
+---
+
+## Sources de données utilisées
+
+Nous utilisons les données publiques mises à disposition par RTE via la plateforme **éco2mix** :
+
+- **Données de consommation et de production** : valeurs en pas de 15 minutes, par filière (nucléaire, hydraulique, éolien, etc.)
+  - **Avantage** : précision temporelle très fine.
+  - **Limite** : nettoyage important à effectuer.
+
+- **Données d’échanges aux frontières et taux de CO₂** :
+  - **Avantage** : permet une visualisation géographique et environnementale.
+  - **Limite** : moins de documentation ; flux non disponibles pour certains jours.
+
+### Fusion :
+Les jeux de données sont **fusionnés et prétraités** dans un script Python commun, avec une sortie **JSON journalier standardisé** (`day_YYYY-MM-DD.json`).
+
+### Plan de secours :
+En cas de problème avec les données de CO₂ ou d’échange, nous nous recentrerons sur l’analyse interne du réseau (production/consommation nationale + saisonnalité).
+
+---
+
+## Travaux importants liés au projet
+
+1. **Projet "eco2mix-explorer" (GitHub)**  
+   - Propose une interface statique pour explorer les données RTE.
+   - Intéressant pour le formatage JSON / structure.
+   - Limites : pas d’interaction temporelle ni de carte.
+
+2. **Datawrapper – Visualisations publiques sur l’énergie**  
+   - Bonnes pratiques de design épuré.
+   - Source d’inspiration pour les courbes lissées et annotations.
+   - Limites : outil fermé, pas de contrôle sur les interactions JS.
+
+3. **Article RTE sur le pic de consommation hivernal (Blog)**  
+   - Donne des clés d’interprétation.
+   - Nous aide pour l’analyse textuelle automatique (expliquer les pics).
+   - Limites : pas d’implémentation, juste un point de vue expert.
+
+---
+
+## Organisation de l'équipe
+
+### Communication
+- **GitHub Projects & Issues** : suivi des tâches et bugs.
+- **Groupe Discord** : communication rapide quotidienne en ligne.
+- **Réunions Discord/présentielles** : 1-2 fois par semaine (mardi/samedi).
+
+### Sessions prévues (hors cours)
+- Sprints les week-ends : samedi après-midi ou dimanche.
+- Codage pair à pair sur les modules JS et intégration finale prévue pendant les vacances NOEL.
+
+### Répartition des rôles (flexibles pour l'instant)
+- **Runnian Lu (Data & Frontend journalier/mois)**  
+  - Traitement Python des données, génération JSON.  
+  - Visualisation principale : courbe interactive de production/consommation (D3.js).  
+  - Structure HTML + CSS modulaire.
+
+- **Hugo ... (Analyse des profils saisonniers et jours ouvrés/week-end)**  
+  - Calculs des profils moyens, écart type et analyses dynamiques.  
+  - Visualisation comparative + texte d’interprétation automatique.
+
+- **Yifan Xiang (Carte des flux transfrontaliers + CO₂)**  
+  - Ajout des colonnes nécessaires dans le traitement.  
+  - Carte D3.geo avec flèches dynamiques et couplage slider.  
+  - Refactoring JavaScript (modularisation, compatibilité).
+
+- **MZ... (Évaluation quotidienne par filière)**  
+  - Analyse quantitative de la production par type (nucléaire, solaire, etc.)  
+  - Préparation d’une visualisation secondaire + synthèse graphique en panneau latéral.  
+
+
+
+Chacun participe également aux choix de design, à l’intégration commune, aux relectures et à la documentation sur GitHub.
+
+---
+
+## Esquisses finales
+
+PNG  
+*Vue des différentes courbes temporelles par type d’analyse*
+
+PNG 
+*Idée de carte dynamique liée au slider + filtres (Import/Export)*
+
+...
+---
+
+## Lien GitHub Wiki
+
+[Lien vers ce document sur notre GitHub Wiki](https://github.com/JonasLUfr/DataVis/wiki/Cadrage)  
+[Feuille de suivi de projet](https://github.com/JonasLUfr/DataVis)
+
+---
