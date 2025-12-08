@@ -73,11 +73,11 @@ En cas de problème avec les données de CO₂ ou d’échange, nous nous recent
 - Codage pair à pair sur les modules JS et intégration finale prévue pendant les vacances NOEL.
 
 ### Répartition des rôles (flexibles pour l'instant)
-- **Runnian Lu (Data & Frontend journalier/mois)** 
-  - Lancement du projet
-  - Traitement Python des données, génération JSON.  
-  - Visualisation principale : courbe interactive de production/consommation (D3.js).  
-  - Structure HTML + CSS modulaire basique.
+- **Runnian Lu (Data & production/consommation journalier/mois)** 
+  - Lancement du projet, préparation du dépôt GitHub
+  - Traitement Python des données, génération JSON: chargement et nettoyage de dataset, calcul de la production totale et génération automatique de fichiers JSON journaliers (day_YYYY-MM-DD.json) utilisables par le front-end.  
+  - Visualisation courbe interactive de production/consommation (D3.js): graphiques interactifs en mode journalier et mensuel (profil moyen), slider temporel, panneau d’analyse automatique, avec une structure modulaire et commentée.  
+  - Construction structure HTML + CSS modulaire basique.
 
 - **Xiang Yifan (Analyse profils saisonniers & Jour ouvré vs Week-end)**  
   - Construction des profils moyens par saison (hiver, printemps, été, automne).  
