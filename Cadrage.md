@@ -112,10 +112,17 @@ En cas de problème avec les données de CO₂ ou d’échange, nous nous recent
   - Carte D3.geo avec flèches dynamiques et couplage slider.  
   - Refactoring JavaScript (modularisation, compatibilité).
 
-- **... (Évaluation quotidienne par filière)**  
-  - Analyse quantitative de la production par type (nucléaire, solaire, etc.)  
-  - Préparation d’une visualisation secondaire + synthèse graphique en panneau latéral.  
+- Mohamad Zaytoun **(Analyse quotidienne et analyse saisonnière du mix renouvelable)**
 
+- Préparation des données JSON dédiées aux visualisations : extraction depuis éCO2mix , sélection des colonnes nécessaires, création de JSON journaliers (valeurs horaires de production par filière pour l’area chart) et JSON saisonniers (filières renouvelables agrégées par saison pour la comparaison inter-saison). Optimisation de la structure des fichiers pour un chargement rapide dans D3.
+
+- Développement de la visualisation journalière (area chart multi-filières) : réalisation d’un graphique interactif affichant une aire par filière, repère temporel dynamique, tooltip détaillé et contrôle d’affichage des filières via la légende.
+
+- Conception de la visualisation saisonnière (analyse des renouvelables) : création de quatre vues comparatives (hiver, printemps, été, automne) permettant de visualiser l’évolution des filières renouvelables, avec filtres ON/OFF pour analyser une ou plusieurs filières dans toutes les saisons.
+
+- Mise en place d’outils d’exploration : gestion du choix de la date, mise en avant des filières renouvelables, interactions permettant d’explorer les courbes de manière précise et intuitive.
+
+- Intégration front-end : insertion des visualisations dans la structure HTML/CSS du projet, ajustements graphiques et harmonisation visuelle pour un rendu clair et professionnel.
 
 
 Chacun participe également aux choix de design, à l’intégration commune, aux relectures et à la documentation sur GitHub.
