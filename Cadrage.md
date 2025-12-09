@@ -36,8 +36,10 @@ Ces tâches sont cruciales pour décrypter le fonctionnement réel du réseau é
 3. Mix de production 
 * Quelle proportion du mix électrique quotidien français est fournie par l'énergie nucléaire ? 
 
-4. Interconnexions européennes & CO₂ & Stockage  
+4. Interconnexions européennes & Impact Carbone  
 * Quels sont les pays les plus dépendants de l'énergie nucléaire française ?  
+* La France est-elle une île énergétique ou dépend-elle de ses voisins pour passer les pics de consommation ?
+* Quel est le solde commercial (Export vs Import) de la France ?
 
 ---
 
@@ -107,10 +109,11 @@ En cas de problème avec les données de CO₂ ou d’échange, nous nous recent
   - Interpretation des pics de consommation (heures de pointe, usages domestiques et professionnels).  
   - Intégration et mise en forme dans les pages HTML dédiées.
 
-- **... (Carte des flux transfrontaliers + CO₂)**  
+- **Hugo Gouillon (Flux Transfrontaliers + CO₂)**  
   - Ajout des colonnes nécessaires dans le traitement.  
   - Carte D3.geo avec flèches dynamiques et couplage slider.  
   - Refactoring JavaScript (modularisation, compatibilité).
+  - Interprétation dynamique du graphique (solde exportateur, partenaire commercial principal)
 
 - Mohamad Zaytoun **(Analyse quotidienne et analyse saisonnière du mix renouvelable)**
 
@@ -135,7 +138,7 @@ PNG
 *Vue des différentes courbes temporelles par type d’analyse*
 
 PNG 
-*Idée de carte dynamique liée au slider + filtres (Import/Export)*
+*Carte flux + co2 : Fond de map centrée sur la France, France qui change de couleur selon l'intensité du co2 dans sa production. Flèches vers les pays voisins (vertes sortantes/exportation et rouges entrantes/importation). Dynamique avec slider temporel*
 
 ...
 ---
