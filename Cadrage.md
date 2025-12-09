@@ -122,7 +122,7 @@ En cas de problème avec les données de CO₂ ou d’échange, nous nous recent
 
   - Mise en place d’outils d’exploration : gestion du choix de la date, mise en avant des filières renouvelables, interactions permettant d’explorer les courbes de manière précise et intuitive.
 
- - Intégration front-end : insertion des visualisations dans la structure HTML/CSS du projet, ajustements graphiques et harmonisation visuelle pour un rendu clair et professionnel.
+  - Intégration front-end : insertion des visualisations dans la structure HTML/CSS du projet, ajustements graphiques et harmonisation visuelle pour un rendu clair et professionnel.
 
 
 Chacun participe également aux choix de design, à l’intégration commune, aux relectures et à la documentation sur GitHub.
