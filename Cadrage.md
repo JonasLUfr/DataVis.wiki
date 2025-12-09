@@ -22,6 +22,25 @@ Ces tâches sont cruciales pour décrypter le fonctionnement réel du réseau é
 
 ---
 
+## Questions 
+1. Équilibre offre VS demande:  
+* À quel moment de la journée les pics de consommation / les déficits de production se produisent-ils ?  
+* Y a-t-il un risque de coupures de courant momentanées ?  
+* À quels moments le biais de prédiction est-il le plus important ?  
+* L'erreur de prévision est-elle plus importante pendant certaines périodes de l'hiver et de l'été ?
+
+2. Profil saisonnier  
+* À quelles heures l’écart entre jour ouvré et week-end est-il le plus important ?  
+* Les jours de grand froid, ces pics sont-ils systématiquement plus élevés que la moyenne saisonnière ?
+
+3. Mix de production 
+* Quelle proportion du mix électrique quotidien français est fournie par l'énergie nucléaire ? 
+
+4. Interconnexions européennes & CO₂ & Stockage  
+* Quels sont les pays les plus dépendants de l'énergie nucléaire française ?  
+
+---
+
 ## Sources de données utilisées
 
 Nous utilisons les données publiques mises à disposition par RTE via la plateforme **éco2mix** :
