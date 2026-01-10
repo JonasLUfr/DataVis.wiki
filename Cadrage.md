@@ -35,6 +35,10 @@ Ces tâches sont cruciales pour décrypter le fonctionnement réel du réseau é
 
 3. Mix de production 
 * Quelle proportion du mix électrique quotidien français est fournie par l'énergie nucléaire ? 
+* Comment évolue la production électrique par filière au cours du temps (à l’échelle journalière ou mensuelle) et quelles filières dominent selon la période observée ?
+* Quelle est la répartition du mix de production électrique par filière sur une période donnée et comment cette répartition évolue-t-elle en fonction des filières sélectionnées ?
+* Comment la production des énergies renouvelables varie-t-elle selon les saisons (hiver, printemps, été, automne) ?
+* Quelles filières renouvelables sont dominantes selon la saison et quelles tendances structurelles peut-on observer dans le mix renouvelable au fil de l’année ?
 
 4. Interconnexions européennes & Impact Carbone  
 * Quels sont les pays les plus dépendants de l'énergie nucléaire française ?  
