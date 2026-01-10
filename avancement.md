@@ -31,3 +31,31 @@
 
 ### Date 16/12/2025 - 07/01/2025
 ...
+ ---
+## Esquisses
+
+PNG  
+*Vue des différentes courbes temporelles par type d’analyse*
+
+PNG 
+*Carte flux + co2 : Fond de map centrée sur la France, France qui change de couleur selon l'intensité du co2 dans sa production. Flèches vers les pays voisins (vertes sortantes/exportation et rouges entrantes/importation). Dynamique avec slider temporel*
+
+PNG  
+*Area chart multi-filières*
+
+<img width="451" height="290" alt="image" src="https://github.com/user-attachments/assets/b2e0725b-c68d-4180-9aff-14acd0ca6195" />
+
+PNG  
+*étude de production par filière*
+
+<img width="451" height="290" alt="image" src="https://github.com/user-attachments/assets/97e8bdef-fd19-4476-979e-e11daed29c42" />
+
+PNG  
+*bar chart production renouvlable par saison*
+
+<img width="451" height="290" alt="image" src="https://github.com/user-attachments/assets/a9dfc4dc-7644-45c5-b013-a857ece748b1" />
+
+
+
+...
+---
