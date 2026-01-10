@@ -144,6 +144,7 @@ PNG
 
 PNG  
 *Area chart multi-filières*
+
 <img width="451" height="290" alt="image" src="https://github.com/user-attachments/assets/b2e0725b-c68d-4180-9aff-14acd0ca6195" />
 
 ...
