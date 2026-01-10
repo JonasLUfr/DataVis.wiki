@@ -142,6 +142,10 @@ PNG
 PNG 
 *Carte flux + co2 : Fond de map centrée sur la France, France qui change de couleur selon l'intensité du co2 dans sa production. Flèches vers les pays voisins (vertes sortantes/exportation et rouges entrantes/importation). Dynamique avec slider temporel*
 
+PNG  
+*Area chart multi-filières*
+<img width="451" height="290" alt="image" src="https://github.com/user-attachments/assets/b2e0725b-c68d-4180-9aff-14acd0ca6195" />
+
 ...
 ---
 
