@@ -147,6 +147,11 @@ PNG
 
 <img width="451" height="290" alt="image" src="https://github.com/user-attachments/assets/b2e0725b-c68d-4180-9aff-14acd0ca6195" />
 
+PNG  
+*étude de production par filière*
+![IMG_2143](https://github.com/user-attachments/assets/97e8bdef-fd19-4476-979e-e11daed29c42)
+
+
 ...
 ---
 
