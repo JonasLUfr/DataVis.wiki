@@ -149,7 +149,14 @@ PNG
 
 PNG  
 *étude de production par filière*
+
 <img width="451" height="290" alt="image" src="https://github.com/user-attachments/assets/97e8bdef-fd19-4476-979e-e11daed29c42" />
+
+PNG  
+*bar chart production renouvlable par saison*
+
+<img width="451" height="290" alt="image" src="https://github.com/user-attachments/assets/a9dfc4dc-7644-45c5-b013-a857ece748b1" />
+
 
 
 ...
