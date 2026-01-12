@@ -8,7 +8,7 @@
 ## Membres du groupe
 1. Membre 1 : Runnian LU
 2. Membre 2 : Yifan XIANG
-3. Membre 3 : 
+3. Membre 3 : Hugo Gouillon
 4. Membre 4 : Mohamad Zaytoun
 
 --
