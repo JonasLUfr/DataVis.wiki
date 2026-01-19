@@ -15,7 +15,7 @@
 
 ## État d’avancement global
 ### Date 12/11/2025 - 02/12/2025  
-- Durant cette période, j’ai principalement travaillé sur la structuration globale du projet de visualisation des données du mix électrique français, en lien avec les données RTE éco2mix.  
+- Durant cette période, on a principalement travaillé sur la structuration globale du projet de visualisation des données du mix électrique français, en lien avec les données RTE éco2mix.  
 - Définition des objectifs de visualisation
 - Questions pertinentes que les graphiques doivent permettre d’explorer
 - Cadrage mise en place.
