@@ -30,7 +30,11 @@
 - Mise en place à des visualisations interactives en D3.js basique et MVP.
 
 ### Date 16/12/2025 - 07/01/2025
-...
+- Synthèse du travail réalisé par chaque membre du groupe afin d’assurer une vision globale et cohérente de l’avancement du projet.
+- Intégration de l’ensemble des graphiques sur une seule page, accompagnée d’un travail de débogage pour corriger les erreurs et améliorer la stabilité de l’affichage.
+- Analyse, structuration et préparation des points clés de la soutenance, avec une révision approfondie des connaissances et concepts essentiels liés au projet.
+- Optimisation du style de la page, incluant l’amélioration du CSS et la révision des textes descriptifs pour une présentation plus claire et plus professionnelle.
+
  ---
 ## Esquisses
 
